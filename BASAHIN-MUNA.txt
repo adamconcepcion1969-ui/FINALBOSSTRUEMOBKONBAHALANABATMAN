@@ -1,0 +1,74 @@
+GUNITALA — Talaang Pampanitikan
+Pangkat II · Mabisang Komunikasyon
+================================================================
+
+PAANO BUKSAN
+  I-double click ang  IDKYOUTUBETUTURIALINDEX.html
+  Gumagana ito offline. Walang kailangang internet.
+
+MGA KAILANGAN PANG GAWIN
+  1. IDAGDAG ANG MGA LARAWAN
+     TAPOS NA ang anim: Nhanz, Brent, Micah, Adam, Bea, at
+     Marchella. Nakagupit na sila sa hugis ng medalyon.
+
+     KULANG PA:  photo-dwyne.jfif  (si Dwyne Detera)
+     Habang wala pa, lalabas ang "DD" sa loob ng medalyon.
+     Hindi ito sira.
+
+     PAANO MAGDAGDAG NG BAGONG LARAWAN
+       a) Palitan ang pangalan ng file. Dapat EKSAKTO ito:
+            photo-nhanz.jfif      photo-brent.jfif
+            photo-micah.jfif      photo-adam.jfif
+            photo-bea.jfif        photo-chella.jfif
+            photo-dwyne.jfif
+       b) Ilagay ito sa parehong folder ng
+          IDKYOUTUBETUTURIALINDEX.html (hindi sa loob ng assets).
+       c) I-refresh ang pahina.
+
+     PAYO SA HUGIS
+       Patayo (portrait) ang medalyon, mga 4:5 ang sukat.
+       Kung landscape ang larawan, gupitin muna ito nang patayo
+       at ilagay ang mukha sa itaas na bahagi. Kung hindi,
+       maaaring maputol ang noo o ulo.
+
+  2. BASAHIN ANG BAGONG TEKSTO
+     Pinalitan ang mga lumang "Lorem ipsum" at placeholder.
+     Suriin at baguhin ayon sa gusto ng pangkat:
+       - IDKYOUTUBETUTURIALINDEX.html
+             ->  Bahagi II "Bakit Mahalaga ang Pagtatala?"
+       - kwentongbayan.html  ->  paalala na wala pang akda
+
+TANDAAN TUNGKOL SA GITLING
+  Inalis ang mga gitling sa lahat ng teksto ng website.
+  Nanatili ang mga gitling sa loob lamang ng mga akda at
+  sa mga pamagat na sinulat ng pangkat, gaya ng
+  "Ang Alamat ng Lumba-lumba" at "Wika, Tulay na Nag-uugnay".
+  Hindi ito dapat baguhin.
+
+ANO ANG NABAGO SA MGA PANGALAN NG FILE
+  MAINPAGEBATMAN.html            ->  IDKYOUTUBETUTURIALINDEX.html
+  ARTIKULOSOMETHINGSOMETHING.html ->  talaan.html
+  Naiwan ang lumang pangalan bilang panandang maglilipat,
+  kaya hindi masisira ang lumang link.
+
+MGA GAMIT SA PAHINA
+  /  o  Ctrl+K   Buksan ang paghahanap sa lahat ng akda
+  ↑              Bumalik sa itaas
+
+PAGBABAGO NG DISENYO
+  assets/gunitala.css   lahat ng kulay, titik, at espasyo
+                        (nasa itaas ang mga token — doon magsimula)
+  assets/gunitala.js    mga galaw at paghahanap
+  assets/akda.js        talaan ng lahat ng akda
+  assets/tipo.css       mga titik (naka-host na dito)
+
+  Halimbawa: para baguhin ang kulay ng lakre, hanapin ang
+  "--lakre" sa itaas ng gunitala.css.
+
+MGA TITIK NA GINAMIT
+  Bodoni Moda        ulo at pamagat
+  EB Garamond        katawan ng teksto
+  Cinzel             maliliit na tuldok at talaan
+  IM Fell English SC mga kicker at petsa
+  Tangerine          lagda
+  Lahat ay SIL Open Font License. Malayang magamit.
